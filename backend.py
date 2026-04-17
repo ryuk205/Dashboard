@@ -49,13 +49,13 @@ class DashboardBackend:
 
     def execute_cmd(self, cmd_str, is_terminal):
         if is_terminal:
-            term_cmd = f"gnome-terminal -- bash -c '{cmd_str}; exec bash'"
+            term_cmd = f"gnome-terminal -- bash -ic '{cmd_str}; exec bash'"
             try:
                 subprocess.Popen(term_cmd, shell=True)
                 return True, "Launched in terminal."
             except Exception as e:
                 try:
-                    term_cmd = f"x-terminal-emulator -e \"bash -c '{cmd_str}; exec bash'\""
+                    term_cmd = f"x-terminal-emulator -e \"bash -ic '{cmd_str}; exec bash'\""
                     subprocess.Popen(term_cmd, shell=True)
                     return True, "Launched in terminal."
                 except Exception as e2:
