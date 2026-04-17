@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Outer App Icon Background -->
+  <rect width="512" height="512" rx="115" fill="#18181b" />
+  
+  <!-- Dashboard Main Frame -->
+  <rect x="46" y="56" width="420" height="400" rx="24" fill="#27272a" stroke="#3f3f46" stroke-width="8"/>
+  
+  <!-- Sidebar -->
+  <rect x="50" y="60" width="100" height="392" rx="20" fill="#18181b" />
+  
+  <!-- Profile Icon in Sidebar -->
+  <circle cx="100" cy="110" r="20" fill="#3f3f46" />
+  
+  <!-- Sidebar Menu Items -->
+  <rect x="75" y="160" width="50" height="12" rx="6" fill="#3b82f6" />
+  <rect x="75" y="190" width="35" height="12" rx="6" fill="#3f3f46" />
+  <rect x="75" y="220" width="45" height="12" rx="6" fill="#3f3f46" />
+  <rect x="75" y="250" width="40" height="12" rx="6" fill="#3f3f46" />
+
+  <!-- Top Stat Card 1 -->
+  <rect x="176" y="80" width="124" height="90" rx="16" fill="#18181b" />
+  <rect x="196" y="100" width="40" height="12" rx="6" fill="#71717a" />
+  <!-- Glowing Dot -->
+  <circle cx="270" cy="125" r="12" fill="#3b82f6" />
+  <!-- Stat Value -->
+  <rect x="196" y="130" width="50" height="20" rx="6" fill="#e4e4e7" />
+
+  <!-- Top Stat Card 2 -->
+  <rect x="320" y="80" width="124" height="90" rx="16" fill="#18181b" />
+  <rect x="340" y="100" width="40" height="12" rx="6" fill="#71717a" />
+  <!-- Glowing Dot -->
+  <circle cx="414" cy="125" r="12" fill="#10b981" />
+  <!-- Stat Value -->
+  <rect x="340" y="130" width="40" height="20" rx="6" fill="#e4e4e7" />
+
+  <!-- Main Chart Area -->
+  <rect x="176" y="190" width="268" height="240" rx="16" fill="#18181b" />
+  
+  <!-- Chart Grid Lines -->
+  <line x1="196" y1="240" x2="424" y2="240" stroke="#3f3f46" stroke-width="2" stroke-dasharray="6,6" />
+  <line x1="196" y1="310" x2="424" y2="310" stroke="#3f3f46" stroke-width="2" stroke-dasharray="6,6" />
+  <line x1="196" y1="380" x2="424" y2="380" stroke="#3f3f46" stroke-width="2" stroke-dasharray="6,6" />
+
+  <!-- Line Chart Background Gradient Fill -->
+  <path d="M 210 360 L 260 290 L 310 320 L 360 240 L 410 210 L 410 380 L 210 380 Z" fill="#3b82f6" opacity="0.25" />
+  
+  <!-- Line Chart Path -->
+  <path d="M 210 360 L 260 290 L 310 320 L 360 240 L 410 210" fill="none" stroke="#3b82f6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Chart Nodes -->
+  <circle cx="210" cy="360" r="6" fill="#ffffff" />
+  <circle cx="260" cy="290" r="6" fill="#ffffff" />
+  <circle cx="310" cy="320" r="6" fill="#ffffff" />
+  <circle cx="360" cy="240" r="6" fill="#ffffff" />
+  <circle cx="410" cy="210" r="6" fill="#ffffff" />
+</svg>

@@ -1,0 +1,93 @@
+{
+    "Native Jellyfin (systemctl)": [
+        {
+            "name": "Start Jellyfin",
+            "command": "sudo systemctl start jellyfin",
+            "terminal": false
+        },
+        {
+            "name": "Stop Jellyfin",
+            "command": "sudo systemctl stop jellyfin",
+            "terminal": false
+        },
+        {
+            "name": "Restart Jellyfin",
+            "command": "sudo systemctl restart jellyfin",
+            "terminal": false
+        },
+        {
+            "name": "Check Status (Terminal)",
+            "command": "sudo systemctl status jellyfin",
+            "terminal": true
+        },
+        {
+            "name": "View Logs (Terminal)",
+            "command": "sudo journalctl -u jellyfin -f",
+            "terminal": true
+        },
+        {
+            "name": "Check Port (Terminal)",
+            "command": "sudo ss -tlnp | grep jellyfin",
+            "terminal": true
+        },
+        {
+            "name": "Enable on Boot",
+            "command": "sudo systemctl enable jellyfin",
+            "terminal": false
+        },
+        {
+            "name": "Disable on Boot",
+            "command": "sudo systemctl disable jellyfin",
+            "terminal": false
+        }
+    ],
+    "Jellyfin2 (Docker)": [
+        {
+            "name": "Start Container",
+            "command": "docker start jellyfin2",
+            "terminal": false
+        },
+        {
+            "name": "Stop Container",
+            "command": "docker stop jellyfin2",
+            "terminal": false
+        },
+        {
+            "name": "Restart Container",
+            "command": "docker restart jellyfin2",
+            "terminal": false
+        },
+        {
+            "name": "Compose Up (-d)",
+            "command": "cd /home/ank/jellyfin2 && docker compose up -d",
+            "terminal": false
+        },
+        {
+            "name": "Compose Down",
+            "command": "cd /home/ank/jellyfin2 && docker compose down",
+            "terminal": false
+        },
+        {
+            "name": "Compose Restart",
+            "command": "cd /home/ank/jellyfin2 && docker compose restart",
+            "terminal": false
+        },
+        {
+            "name": "Check Status (ps)",
+            "command": "docker ps",
+            "terminal": true
+        },
+        {
+            "name": "View Logs (Terminal)",
+            "command": "docker logs -f jellyfin2",
+            "terminal": true
+        }
+    ],
+    "neofetch": [
+        {
+            "name": "neofetch",
+            "command": "neofetch",
+            "terminal": true
+        }
+    ]
+}
