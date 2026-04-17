@@ -25,7 +25,7 @@ sudo apt install python3-pyqt6 -y
 
 1. Clone this repository to your machine:
    ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
+   git clone https://github.com/ryuk205/Dashboard.git
    cd your-repo-name
    ```
 
